@@ -1,0 +1,12 @@
+/*
+    Сума чисел:
+    Дано масив чисел [1, 2, 2, 3, 4, 4]. 
+    Знайти суму.
+*/
+
+const numbers = [1, 2, 2, 3, 4, 4];
+
+// reduce накопичує суму, починаючи з 0
+const total = numbers.reduce((acc, n) => acc + n, 0);
+
+console.log(total); // 16
